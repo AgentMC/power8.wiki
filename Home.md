@@ -29,8 +29,8 @@ However, some localizations may be outdated, and new features may contain bugs. 
 
 ## Screenshots ##
 
-![Screenshot under W8](https://power8.googlecode.com/svn/wiki/Power8_401_0_W8.png)
-![Screenshot under W7](https://power8.googlecode.com/svn/wiki/Power8_401_1_W7_JL2.png)
+![Screenshot under W8](https://github.com/AgentMC/power8/wiki/Images/Power8_401_0_W8.png)
+![Screenshot under W7](https://github.com/AgentMC/power8/wiki/Images/Power8_401_1_W7_JL2.png)
 
 ## Download ##
 
@@ -120,8 +120,8 @@ Want to help Power8 development? Visit <a href='Donate.md'>Donation Page</a>.
     * Allows to enable automatic check for updates;
     * Allows to block Metro corner mouse rectangles;
     * Allows to show About window;
-    * Allows to exit application;<br />![https://power8.googlecode.com/svn/wiki/Power8_401_3_MainContext.png](https://power8.googlecode.com/svn/wiki/Power8_401_3_MainContext.png)
-  1. Context menu over menu items (Open folder, Open common folder, Run, Run as Administrator, ...): ![https://power8.googlecode.com/svn/wiki/Power8_401_2_WXP_Context.png](https://power8.googlecode.com/svn/wiki/Power8_401_2_WXP_Context.png) <br />(screenshot taken under WindowsXP SP3 RU, take a note on how Power8 uses system localized elements);
+    * Allows to exit application;<br />![Screenshot of main context menu](https://github.com/AgentMC/power8/wiki/Images/Power8_401_3_MainContext.png)
+  1. Context menu over menu items (Open folder, Open common folder, Run, Run as Administrator, ...): ![Screenshot of context menu over Start Menu](https://github.com/AgentMC/power8/wiki/Images/Power8_401_2_WXP_Context.png) <br />(screenshot taken under WindowsXP SP3 RU, take a note on how Power8 uses system localized elements);
   1. Activated by hot key (Alt+Z) (see details [here](http://code.google.com/p/power8/wiki/FeatureDetails#Alt+Z_hotkey));
   1. Checks for updates (see details [here](http://code.google.com/p/power8/wiki/FeatureDetails#Check-for-update));
   1. Has dedicated special menued folder buttons: open folder or show the menu with contents(see details [here](http://code.google.com/p/power8/wiki/FeatureDetails#Menu_buttons));

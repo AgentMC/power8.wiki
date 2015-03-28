@@ -2,12 +2,13 @@
 
 ## The start menu replacer for Win8, styled and integrated inside taskbar. ##
 
-<table><tr><td valign='top'>Designed for <b>Windows8</b>, works under <b>Windows10</b>, XP SP3 and Se7en SP1 as well.<br />See feature list below screenshots.<br />
+Designed for <b>Windows8</b>, works under <b>Windows10</b>, XP SP3 and Se7en SP1 as well.<br/>
+Seescreenshots below, and feature list below screenshots.<br />
 Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=17113'>(here)</a>. Works better with .Net 4.5 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=28978'>(here)</a>.<br>
-<br>
+<br/>
 Press about us: <a href='http://www.addictivetips.com/windows-tips/power8-start-menu-for-windows-8-that-can-block-metro-features/'>www.addictivetips.com</a> | <a href='http://www.geekissimo.com/2012/07/16/power8-miglior-menu-start-windows-8/'>www.geekissimo.com</a> | <a href='http://www.intowindows.com/power8-powerful-start-menu-for-windows-8/'>www.intowindows.com</a> | <a href='http://www.drwindows.de/content/414-power8-bisher-kompletteste-startmenue-ersatz-fuer-windows.html'>www.drwindows.de</a> | <a href='http://www.guiadowindows.net/power8/'>www.guiadowindows.net</a> | <a href='http://reviews.cnet.com/8301-33642_7-57496506-292/how-to-get-the-start-menu-back-in-windows-8/'>cnet.com</a> | <a href='http://www.geek.com/articles/chips/how-to-start-menu-in-windows-8-2012116/'>geek.com</a>
 
-<h2>Benefits:</h2>
+## Benefits: ##
 <ul><li>No system files patching;<br>
 </li><li>No hooks over system objects;<br>
 </li><li>No app-init DLLs;<br>
@@ -17,25 +18,29 @@ Press about us: <a href='http://www.addictivetips.com/windows-tips/power8-start-
 </li><li>Small, fast and powerful;<br>
 </li><li>Open-source;</li></ul>
 
-<h2>Current version</h2>
+## Current version ##
 
 Current version is <b>V. 1.5.4 Beta: v.1.5.4.816</b>.<br>
 See <a href='http://code.google.com/p/power8/wiki/Changelog'>change log</a> for details on what's new in this release.<br>
-<br>
 See <a href='http://code.google.com/p/power8/wiki/KnownIssues'>known issues</a> for the list of problems already found.<br>
-<br>
+
 <b>Power8 should work without problems. Please notify us if Power8 fails to startup or dies during runtime!<br>
 However, some localizations may be outdated, and new features may contain bugs. If you find that new features behave glitchy, please notify us as well</b>
 
-<h2>Download</h2>
+## Screenshots ##
+
+![Screenshot under W8](https://power8.googlecode.com/svn/wiki/Power8_401_0_W8.png)
+![Screenshot under W7](https://power8.googlecode.com/svn/wiki/Power8_401_1_W7_JL2.png)
+
+## Download ##
 
 See <a href='http://code.google.com/p/power8/wiki/AboutDOWNLOADS'>downloads page</a> about featured and other downloads. Please do <b>NOT</b> use Internet Explorer when downloading file since it may cause you installation problems.<br>
 <br>
 You can also inspect the source online and download it with any svn client, for example <a href='http://tortoisesvn.net/'>Tortoise Svn</a>. If you'd like to build the complete solution you will need to install <a href='http://www.advancedinstaller.com/'>Advanced Installer</a> to obtain MSI package. Note that .aip and .aiproj files are under Subversion control and may change in future.<br>
 <br>
 We also highly recommend to use <code>ReSharper</code> when working with C# code. <a href='http://www.jetbrains.com/resharper/features/index.html?linklogos'><img src='http://www.jetbrains.com/resharper/features/rs/rs1/rs120x30_white.gif' alt='The Most Intelligent Add-In To Visual Studio' border='0' /></a> @<code>JetBrains</code>: thanks for supporting the open-source!<br>
-<br>
-<h2>Contact us!</h2>
+
+## Contact us! ##
 
 Project is developed by Kiev (Ukraine) based developers: <br />
 <b>Mike "AgentMC" Makarov</b>: (core logic, system integration) agentmc-at-mail.ru, skype: hack-designer;<br />
@@ -66,37 +71,14 @@ Localization (20 languages) is done by:<br>
 Want to <b>have Power8 in your language?</b> Read <a href='Localization.md'>Localization</a> page.<br>
 <br>
 <b>Have ideas or suggestions?</b> Contact us directly, use forums below or comment on these pages: <a href='Roadmap.md'>Roadmap</a>, <a href='FeatureRequests.md'>FeatureRequests</a>.<br>
-<br>
-<br>
-<h2>Donate Us</h2>
-Want to help Power8 development? Visit <a href='Donate.md'>Donation Page</a>.<br>
-</td><td valign='top'>
-</td><td valign='top'>
-<table><tr><td width='90' align='center'>Rated<div><a href='http://www.primewares.com/links.php?id=53104'><img src='http://www.primewares.com/images/star.png' /><b>Excellent</b></a></div>by Primewares<br>
-<br>
-<hr/><br>
-<br>
-<br>
-<a href='http://www.downloadtyphoon.com/power8/infosqixaztn'><img src='http://www.downloadtyphoon.com/templates/downty/images/award_88x31_5.gif' title='Download Typhoon 5 stars' border='0' width='88' height='31' /></a></td>
-<td width='170'><a href='http://www.softpedia.com/progClean/Power8-Clean-219120.html' title='100% FREE Certified by Softpedia'><img src='http://s1.softpedia-static.com/base_img/softpedia_free_award_f.gif' border='0' width='170' height='116' /></a></td>
-<td width='180'><a href='http://www.windows7download.com/win7-power8/pcuetujj.html'><img src='http://www.windows7download.com/img/awards/award_88x31_5.png' title='Windows 7 Download 5 stars' border='0' width='88' height='31' /></a>
-<a href='http://www.windows7download.com/win7-power8/pcuetujj.html'><img src='http://www.windows7download.com/img/awards/windows7compatible_88x31.png' title='Windows 7 Download: compatible with Windows 7' border='0' width='88' height='31' /></a>
-<a href='http://www.x64bitdownload.com/downloads/t-64-bit-power8-download-pqqeynhd.html'><img src='http://www.x64bitdownload.com/img/award_88x31_5.gif' title='X 64-bit Download 5 stars' border='0' width='88' height='31' /></a>
-<a href='http://www.x64bitdownload.com/downloads/t-64-bit-power8-download-pqqeynhd.html'><img src='http://www.x64bitdownload.com/img/compatible_88x31.gif' title='X 64-bit Download: x64 Compatible' border='0' width='88' height='31' /></a>
-</td>
-<td align='center'><a href='http://www.winload.de/download/power8-118961#utm_source=PS&utm_medium=BL&utm_campaign=Badge'><img src='http://www.giga.de/static/badges/img/2320325_software.png' alt='Download Power8' border='0' title='Download Power8' /></a></td></tr>
-<tr><td align='center'><a href='http://www.downloadatlas.com/open-source-33dc7fdb.html'><img src='http://www.downloadatlas.com/images/editors_choice.png' alt="Power8 Editor's Choice" height='80' width='80' title="DownloadAtlas: Editor's choise!" /></a></td>
-<td align='center'><a href='http://www.downloadatlas.com/open-source-33dc7fdb.html'><img src='http://www.downloadatlas.com/clean-awards/power8-by-power8.png' alt='Power8 is clean!' height='114' width='160' title='DownloadAtlas: 100% clean software!' /></a></td>
-<td align='center'><a href='http://www.chip.de/downloads/Power8_56797104.html'><img src='http://i41.fastpic.ru/big/2012/0815/15/32364238931bfc6b3d152fb70ef94315.png' alt='Chip pick' height='79' width='180' title='Chip-online: the ChipPick!' /></a></td>
-<td align='center'><a href='http://www.bestfreewaredownload.com/freeware/t-free-power8-freeware-tgqznqkw.html'><img src='http://www.bestfreewaredownload.com/images/BFD_award5.png' alt='5 starts @ Best Freeware Download' width='115' title='5 stars at Best Freeware Download!' /></a></td></tr>
-<tr><td><font color='white'>CELL PLACEHOLDER</font></td>
-<td align='center'><a href='http://www.windows8downloads.com/win8-power8-portable-ytnswzgk/'><img src='http://www.windows8downloads.com/img/awards/award_5.png' alt='5 stars by Windows8Downloads.com' height='80' width='160' title='Windows8Downloads: 5 stars award' /></a></td>
-<td align='center'><a href='http://www.windows8downloads.com/win8-power8-portable-ytnswzgk/'><img src='http://www.windows8downloads.com/img/awards/windows8compatible.png' alt='Compatible with Windows8' height='80' width='160' title='Windows8Downloads: compatible with Windows8' /></a></td>
-<td><font color='white'>CELL PLACEHOLDER</font></td></tr></table>
-<img src='https://power8.googlecode.com/svn/wiki/Power8_401_0_W8.png' /> <br />
-<img src='https://power8.googlecode.com/svn/wiki/Power8_401_1_W7_JL2.png' />
-</td></tr></table>
+
+
+## Donate Us ##
+
+Want to help Power8 development? Visit <a href='Donate.md'>Donation Page</a>.
+
 ## Get support`*` ##
+
 `*`Descriptions of forums taken from the respective forums directly, except minor additions; order of list at the moment of creation is the same as in my Opera bookmarks. If you're the site owner/admin and you want to put different description here, contact us. If you want to add your site to list, contact us as well.
 
 **Power8 support forums:**
@@ -117,8 +99,8 @@ Want to help Power8 development? Visit <a href='Donate.md'>Donation Page</a>.<br
   * [OsZone.net](http://forum.oszone.net/thread-215633-7.html) -  Как вернуть меню "Пуск", отключить Metro UI... - топик на компьютерном информационном портале OS-Zone;
   * [PcPortal.org.ru](http://pcportal.org.ru/forum/58-3236-70490-16-1341397783) - Кнопка Пуск для Windows 8 - топик на компьютерном портале PC Portal.
 
-
 ## What it can do already: ##
+
   1. Launches :) and positions itself in the Taskbar opposite to Show Desktop button. For XP, it places itself over Start button;
   1. Styled similar to Show Desktop button (as in Developer Preview);
   1. Power and session features:
@@ -156,5 +138,3 @@ Want to help Power8 development? Visit <a href='Donate.md'>Donation Page</a>.<br
   1. Allows you to configure various settings in the settings window (see details [here](http://code.google.com/p/power8/wiki/FeatureDetails?ts=1341394437&updated=FeatureDetails#Settings_window)).
 
 **See more details under FeatureDetails page.**
-
-<font color='#EEEEEE' size='1'>search engine optimization: Windows 8 start button Windows8 start menu download Start 8 windows shell classic start menu windows8 Start menu substitute replacement</font>

@@ -1,1 +1,1 @@
-Placeholder for the prizes given to Power8
+Placeholder for the awards given to Power8, and for screenshots.

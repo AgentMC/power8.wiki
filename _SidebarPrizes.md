@@ -13,7 +13,7 @@
         </td>
     </tr>
     <tr>
-        <td align='center'><a href='http://www.chip.de/downloads/Power8_56797104.html'><img src='http://i41.fastpic.ru/big/2012/0815/15/32364238931bfc6b3d152fb70ef94315.png' alt='Chip pick' height='79' width='180' title='Chip-online: the ChipPick!' /></a></td>
+        <td align='center'><a href='http://www.chip.de/downloads/Power8_56797104.html'><img src='https://github.com/AgentMC/power8/wiki/Images/ChipPick.png' alt='Chip pick' height='79' width='180' title='Chip-online: the ChipPick!' /></a></td>
     </tr>
     <tr>
         <td align='center'><a href='http://www.softpedia.com/progClean/Power8-Clean-219120.html' title='100% FREE Certified by Softpedia'><img src='http://s1.softpedia-static.com/base_img/softpedia_free_award_f.gif' border='0' width='170' height='116' /></a></td>

@@ -27,11 +27,6 @@ See <a href='https://github.com/AgentMC/power8/wiki/KnownIssues'>known issues</a
 <b>Power8 should work without problems. See [stability chart](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS#exceptions-tracing) for more information.<br/>
 However, some localizations may be outdated, and new features may contain bugs. If you find that new features behave glitchy, please notify us as well.</b>
 
-## Screenshots ##
-
-![Screenshot under W8](https://github.com/AgentMC/power8/wiki/Images/Power8_401_0_W8.png)
-![Screenshot under W7](https://github.com/AgentMC/power8/wiki/Images/Power8_401_1_W7_JL2.png)
-
 ## Download ##
 
 See [downloads page](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS). Please do <b>NOT</b> use Internet Explorer when downloading file since it may cause you installation problems.
@@ -39,6 +34,11 @@ See [downloads page](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS). Ple
 You can also inspect the source online and download it as zip (see sidebar), or `clone` main repo with any git client (even with [Visual Studio](https://www.visualstudio.com/)). If you'd like to build the complete solution you will need to install <a href='http://www.advancedinstaller.com/'>Advanced Installer</a> to obtain MSI package.
 
 We also highly recommend to use <a href='http://www.jetbrains.com/resharper/features/index.html?linklogos'><img src='http://www.jetbrains.com/resharper/features/rs/rs1/rs120x30_white.gif' alt='ReSharper - The Most Intelligent Add-In To Visual Studio' border='0' /></a> when working with C# code. **@JetBrains**: thanks for supporting the open-source!
+
+## Screenshots ##
+
+![Screenshot under W8](https://github.com/AgentMC/power8/wiki/Images/Power8_401_0_W8.png)
+![Screenshot under W7](https://github.com/AgentMC/power8/wiki/Images/Power8_401_1_W7_JL2.png)
 
 ## Contact us! ##
 

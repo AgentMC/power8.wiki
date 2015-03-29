@@ -9,8 +9,7 @@ Here comes the power of community. If you want Power8 to be run in your mother t
 What you need is basically just couple of steps:
 
 ## 1. Get RESX file to translate ##
-Download this file:
-https://power8.googlecode.com/svn/trunk/Properties/Resources.resx - Main (and the only) resource file
+Download [Resources.resx](https://raw.githubusercontent.com/AgentMC/power8/master/Properties/Resources.resx) — main (and the only) resource file
 
 ## 2. Get Tool to translate ##
 There are many tools to do this. The first simple one I found is [Resx Editor](http://sourceforge.net/projects/resx/). [Download](http://sourceforge.net/projects/resx/files/latest/download) it.
@@ -20,6 +19,8 @@ Open the file you got with Resx Editor you got, and translate all the rows you c
 
 ## 4. Join your translation to Power8 ##
 After you translated everything, contact any of the project team members, giving us these files and the Culture you're translating them into. For more information on culture, visit http://msdn.microsoft.com/ru-ru/goglobal/bb896001.aspx
+
+You can also do this in form of Pull Request, of course.
 
 That's it!
 
@@ -36,7 +37,6 @@ After that, we usually send the new translator the special build, that allows to
 
 ## Side notes ##
   1. Resx files have comments on some lines - follow them.
-  1. If you like, after you contributed the translation, we can grant you a Contributor status.
   1. Your translation will be automatically shown on the Windows system where current UI language is set to your culture.
   1. After your translation is joined the project, we will put your name to main project page, and we can put there some your id/link/etc.
   1. One of the translatable resources is URL that you can use to point to your site, or use mailto: URI format; other one is string that includes your name - you and your contacts will be displayed in P8's About window.
@@ -51,8 +51,7 @@ We do it only in case there's someone to translate the new strings. If the local
 
 After the sync is completed, we notify translators, and this notification contains the list of new strings.
 
-Then, the preferred way is to proceed as described above except you download your culture's ResX. To do it, go [here](https://code.google.com/p/power8/source/browse/#svn%2Ftrunk%2FProperties), click on ResX you need (for example, `Resources.ru.resx` file), and then on the right side, click the "View raw file" link and select "Save Link As.." or "Save Target As..." or whatever your browser suggests for saving link target locally. The file will be downloaded to your PC.
-![https://power8.googlecode.com/svn/wiki/Power8New02.png](https://power8.googlecode.com/svn/wiki/Power8New02.png)
+Then, the preferred way is to proceed as described above except you download your culture's ResX. To do it, go [here](https://github.com/AgentMC/power8/tree/master/Properties), click on ResX you need (for example, `Resources.ru.resx` file), and then on the top, right-click the "Raw" link and select "Save Link As.." or "Save Target As..." or whatever your browser suggests for saving link target locally. The file will be downloaded to your PC.
 
 It is recommended that you check **ALL** the strings in the file in case we forgot something and ensure that they are translated.
 

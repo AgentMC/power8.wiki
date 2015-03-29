@@ -6,7 +6,7 @@ Release dedicated to some bugs, optimizations and migration to GitHub.
   1. `[changed]` Slightly corrected the behavior of detach-removable-drives fix so it will be more stable;
   1. `[changed]` Send little bit less data to Google Analytics;
   1. `[fixed]` `OverflowException` occurring sometimes under 64 bit systems. It could prevent removable drives from being safe-detached (successor bug to fixes in 1.5.4 and 1.5.5);
-  1. `[fixed]` Labels in network-mapped drives under Computer manu-button. Now they show real user/system set display names, not target volume labels;
+  1. `[fixed]` Labels in network-mapped drives under Computer menu-button. Now they show real user/system set display names, not target volume labels;
   1. `[fixed]` Case when under special conditions under Windows 8.1 Power8 wouldn't integrate in the taskbar, and starts instead floating over desktop;
   1. `[fixed]` `InvalidThreadStateException` which could occur if quickly switch update thread off and then on;
   1. `[fixed-GA]` fixed `InvalidCastException` in `MfuList`;

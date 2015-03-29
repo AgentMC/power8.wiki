@@ -42,7 +42,7 @@ We also highly recommend to use <a href='http://www.jetbrains.com/resharper/feat
 
 ## Contact us! ##
 
-Project is developed by Kiev (Ukraine) and Gent (Belgium) based developers: <br />
+Project is developed by developers from Ukraine: <br />
 **Mike "AgentMC" Makarov**: (core logic, system integration) agentmc-at-mail.ru, skype: hack-designer;<br />
 **Andrey Khabalevskyi**: (UI, design, user interaction): xabalevskii-at-gmail.com, skype: xabalevskii;
 

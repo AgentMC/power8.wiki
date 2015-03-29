@@ -4,13 +4,13 @@
 
 This feature checks for new version. When you check the corresponding menu item in context menu of Power8 button, the check begins the same moment. The check also starts when Power8 is launched if this setting was set previously.
 
-After that, the check occurs every 12 hours.
+After that, the check occurs every 12 hours. In fact, there's more complex logic in place, so the check occurs every 12-13 hours, taking into account time when your PC sleeps. See [1.4.0 changelog](https://github.com/AgentMC/power8/wiki/Changelog#version-14-beta-v140555-19122012) for details.
 
-Each check downloads 2.26 KB file named `"AssemblyInfo.cs"` from the project source code and uses it to identify the version.
+Each check downloads 2.5 KB file named `AssemblyInfo.cs` from the project source code and uses it to identify the version.
 
 At the moment, when version is found, there are 2 possibilities. If update files are available, the update dialog will show up.
 
-![http://power8.googlecode.com/svn/wiki/Power8New04.png](http://power8.googlecode.com/svn/wiki/Power8New04.png)
+![Screenshot of update dialog](https://github.com/AgentMC/power8/wiki/Images/Power8New04.png)
 
 In this window, "Download and Update" means Power8 will download the current MSI package (download progress will be shown in progress bar), launch it and exit. At the moment it is not a silent install, you'll have to go through all the steps, though previous version will be removed automatically by installer. In future this may be changed, and silent install will be applied.
 
@@ -18,7 +18,7 @@ Also, when choosing this option, the path to currently run Power8 copy will be p
 
 "Download MSI" and "Download 7z" will put corresponding update packages to where you define, and navigate the system to this location.
 
-When any of update files is not available, the simplified message will be displayed<br />![https://power8.googlecode.com/svn/wiki/Power8_401_5_UpdateMsg.png](https://power8.googlecode.com/svn/wiki/Power8_401_5_UpdateMsg.png)
+When any of update files is not available, the simplified message will be displayed<br />![legacy update message screenshot](https://github.com/AgentMC/power8/wiki/Images/Power8_401_5_UpdateMsg.png)
 
 This behavior is a subject to change in future.
 
@@ -26,17 +26,17 @@ This behavior is a subject to change in future.
 
 Power8 uses Alt+Z hotkey to show Start Window, like Windows itself reacts on "Windows" key.
 
-The idea originally was to use "Win+Z" hotkey, but starting Windows8, Win+**combinations are prohibited.**
+The idea originally was to use "Win+Z" hotkey, but starting Windows8, Win+\* combinations are prohibited.
 
 When you press Alt+Z, Power8 determines the location of the Mouse cursor and shows the window in the closest desktop corner possible.
 
-Pressing Alt+Z again will close the window.
+Starting from 1.5 this feature (a.k.a. Auto-corner) can be disabled in settings. See [below](https://github.com/AgentMC/power8/wiki/FeatureDetails#15-new-settings-on-general-tab).
 
-Starting from 1.5 the behavior of the feature may change depending on configuration. See [below](https://code.google.com/p/power8/w/edit.do#1.5:_New_settings_on_General_tab).
+Pressing Alt+Z again will close the window.
 
 ## Menu buttons ##
 
-![https://power8.googlecode.com/svn/wiki/Power8_401_6_MenuBtns.png](https://power8.googlecode.com/svn/wiki/Power8_401_6_MenuBtns.png)
+![Menu buttons](https://github.com/AgentMC/power8/wiki/Images/Power8_401_6_MenuBtns.png)
 
 All 5 menu buttons have submenus that contain items.
 
@@ -50,7 +50,7 @@ All menu items have a context menu that will allow you to Open item, show it's P
 
 ## Computers List ##
 
-![https://power8.googlecode.com/svn/wiki/Power8_401_7_CompList.png](https://power8.googlecode.com/svn/wiki/Power8_401_7_CompList.png)
+![Computers list screenshot](https://github.com/AgentMC/power8/wiki/Images/Power8_401_7_CompList.png)
 
 When there are more than 10 computers over network available (like if you're in Enterprize-size domain), only 1st ten entries will be shown. All others are accessible via "Computers List" window, that is shown when you click "Show more..." menu item.
 
@@ -60,7 +60,7 @@ It is planned that there will be a specific configurable context menu with items
 
 ## Search ##
 
-![https://power8.googlecode.com/svn/wiki/Power8_401_8_Search.png](https://power8.googlecode.com/svn/wiki/Power8_401_8_Search.png)
+![Search screenshot](https://github.com/AgentMC/power8/wiki/Images/Power8_401_8_Search.png)
 
 There are 3 ways to search using Power8.
 
@@ -81,7 +81,7 @@ Starting from 1.0-1.1 the Internal search works in 2 modes in parallel:
   * camel search - much more complicated way to search your computer. It searches specific strings constructed from certain characters from the item's title, description and so on. It's simpler to show some examples:
     * "paf" will bring you "Programs and Features";
     * "pvz" will bring you "Plants vs. Zombies";
-    * "nfs" will bring you... yes, the `NeedForSpeed` or something in it's folder.
+    * "nfs" will bring you... yes, the NeedForSpeed or something in it's folder.
 
 ### Windows Search ###
 This search type uses Windows Search engine and can be launched along with internal search. However, to run it, you must have Windows Search enabled on your PC. It is done on W7/W8 by default, but can be switched off. In this case there will be no search results using this search.
@@ -103,15 +103,17 @@ The rule about 3 search text chars is still valid for Limited Windows Search, th
 This is completely different search type. No results will be produced in P8 window, instead you use it like a shortcut to your favorite search engines.
 
 The format of query is "key query" (with space inside), where key is 1 character (case sensitive, "a" not equal to "A") from the table below, and query is your search string. Starting from 1.2 you can change these search providers using corresponding tab in Settings dialog (see below). By default, the following list is provided:
-|b|Bing|
-|:|:---|
-|d |Baidu|
-|g |Google.com (https)|
-|w |Wikipedia (english)|
-|y |Yandex.com|
-|в|Wikipedia (русский)|
-|г|Google.ru (https)|
-|я|Яndex.ru|
+
+|Key|Search engine|
+|---|-------------|
+|b  |Bing         |
+|d  |Baidu        |
+|g  |Google.com (https)|
+|w  |Wikipedia (english)|
+|y  |Yandex.com   |
+|в  |Wikipedia (русский)|
+|г  |Google.ru (https)|
+|я  |Яndex.ru     |
 
 This search is not even deferred - it's manual. When you press enter, the default system browser will be launched to show you the results of the search query using the site chosen.
 
@@ -155,38 +157,38 @@ Note that all your changes done in this window become effective immediately, you
 
 The new Settings window is available starting Power8 v.1.1. Right-click Start button, snd choose "Settings" to open the window.
 
-![https://power8.googlecode.com/svn/wiki/Power8_401_9_Settings.png](https://power8.googlecode.com/svn/wiki/Power8_401_9_Settings.png)
+![Settings dialog](https://github.com/AgentMC/power8/wiki/Images/Power8_401_9_Settings.png)
 
 The window has the following options:
   * Auto-Start/Check for updates/Block Metro (Win8 only) - duplicate corresponding context menu items of Start button;
-  * Watch removable drives - allows you to make Power8 bypass the removable drives when listening to changes in the file system. This will allow you to safe-eject the removable drive, but also will eliminate the drive from Power8's computer menu-button's children. When switched on, this setting prevents removable devices to be ejected. So to eject these devices - switch it off. You can switch it on back after ejecting the device;
-  * Auto-sort menus and lists... will sort Start menu and Computer's children items when new file or folder appeas in the system. Default is unchecked which helps you to identify that new files or folders were created during curent session;
+  * Watch removable drives - when switched off, this will eliminate the drive from Power8's computer menu-button's children. When switched on, this setting previously prevented removable devices from being ejected. This behavior is fixed now so this option remains sort of legacy one;
+  * Auto-sort menus and lists... will sort Start menu and Computer's children items when new file or folder appears in the system. Default is unchecked which helps you to identify that new files or folders were created during current session (they are placed at the very bottom of the list);
   * Restart application when fatal error occurs - when Power8 faces unrecoverable error it will automatically restore itself;
   * Exchange All Programs and Search bar for better usability - starting from 1.4.3, you can use this option to add a bit of AI to Power8. That is, when it detects that it's running inside horizontal taskbar which is at the bottom of the screen, it automatically exchanges 2 mentioned controls to make you be able to access Start menu faster and move mouse less after clicking the main Power8 button:
-![http://power8.googlecode.com/svn/wiki/Power8_413_0_ExApSeBar.png](http://power8.googlecode.com/svn/wiki/Power8_413_0_ExApSeBar.png)
+![Screenshot of adaptive layout](https://github.com/AgentMC/power8/wiki/Images/Power8_413_0_ExApSeBar.png)
   * Configure Start button (Win7+). Allows you to configure layout and look of the Start button to adjust it for your needs:
     * Aspect ratio sets the size of Start button;
     * Follow taskbar orientation will invert the Aspect Ratio when taskbar is located horizontally;
     * Select image allows you to select png/jpeg/gif/tiff image to put on the Start button instead of Windows rectangle;
       * You can doubleclick the textbox to clear its contents;
   * All programs text - sets text of Start Menu;
-  * Inform me about configuration changes will, when turned on:
+  * Inform me about configuration issues will, when turned on:
     * Mark Auto-Start and Auto-update options with Red color if they are unchecked;
     * Display warning sign and a hint over the Start button:
-![https://power8.googlecode.com/svn/wiki/Power8_401_10_NotifyMark.png](https://power8.googlecode.com/svn/wiki/Power8_401_10_NotifyMark.png)
+![Screenshot of warning over main button](https://github.com/AgentMC/power8/wiki/Images/Power8_401_10_NotifyMark.png)
   * Show Donate menu item - allows you to hide "Donate" menu item which appears in Main button context menu in case you don't want to support the developers team;
 
 ### 1.5: New settings on General tab ###
 
 As of 1.5, several new settings were added to General tab:
-  * Show Main window close to Mouse after Alt+Z: when corresponding key combination is pressed and this setting is switched on, the Main window will be displayed not near the mouse pointer as it was before but in the corner occupied by Power8 button;
+  * Show Main window close to Mouse after Alt+Z: when corresponding key combination is pressed and this setting is switched off, the Main window will be displayed not near the mouse pointer as it was before but in the corner occupied by Power8 button;
   * Confirm and/or Force power actions. By default (and previously) when user presses power button - Shutdown, Sleep, etc. - this action invoked in Forced mode and without any confirmation, immediately. New settings allow user to alternate this behavior;
   * Stretch Image parameter of Configure Start Button block: when image is set you may select one of the four layout options for image. It is simpler to experiment with setting than to describe intended result here so it's up to you to try;
   * Compact menu style...: displays contents of Programs folder right under start menu item, just like it was done in Windows 98.
 
 ### 1.2-1.3: Menu-buttons, web search engines and most frequently used list ###
 
-![http://power8.googlecode.com/svn/wiki/Power8New03.png](http://power8.googlecode.com/svn/wiki/Power8New03.png)
+![Menu-buttons](https://github.com/AgentMC/power8/wiki/Images/Power8New03.png)
 
 Using these tabs, you can either hide some of Menu-buttons, or edit the list and contents of available web search engines, and  finally, set the MFU list style used by Power8.
 

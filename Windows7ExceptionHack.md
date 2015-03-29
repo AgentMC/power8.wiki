@@ -10,7 +10,7 @@ Power8 crashes right on start-up, or it crashes when you hover the main button w
 
 `   at System.Double.Equals(Object obj)`
 
-Examples can be found here: [Issue 9](https://code.google.com/p/power8/issues/detail?id=9).
+Examples can be found here: [issue 9](https://github.com/AgentMC/power8/issues/9).
 
 # Cause #
 

@@ -21,8 +21,8 @@ Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/detai
 ## Current version ##
 
 Current version is **1.5.5 Beta: v.1.5.5.838**.<br/>
-See <a href='https://github.com/AgentMC/power8/wiki/Changelog'>change log</a> for details on what's new in this release.<br>
-See <a href='https://github.com/AgentMC/power8/wiki/KnownIssues'>known issues</a> for the list of problems already found.<br>
+See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
+See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
 <b>Power8 should work without problems. See [stability chart](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS#exceptions-tracing) for more information.<br/>
 However, some localizations may be outdated, and new features may contain bugs. If you find that new features behave glitchy, please notify us as well.</b>

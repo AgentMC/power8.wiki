@@ -1,11 +1,11 @@
 # Downloads #
 
-| Status | Type | Version | Link | Changelog |
-|--------|------|-------------|----------|---------------|
-|Latest  |MSI   |1.5.5.838|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.5.838.msi) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-155-beta-v155838-01122014)|
-|Latest  |7z    |1.5.5.838|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.5.838.7z) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-155-beta-v155838-01122014)|
-|Previous|MSI   |1.5.4.817|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.4.817.msi) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-154-beta-v154817-09102014)|
-|Previous|7z    |1.5.4.817|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.4.817.7z) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-154-beta-v154817-09102014)|
+| Status | Type | Version  | Link     | Changelog     |
+|--------|------|----------|----------|---------------|
+|Latest  |MSI   |1.5.6.1576|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.6.1576.msi) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-156-beta-v1561576-29032015)|
+|Latest  |7z    |1.5.6.1576|[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.6.1576.7z) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-156-beta-v1561576-29032015)|
+|Previous|MSI   |1.5.5.838 |[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.5.838.msi) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-155-beta-v155838-01122014)|
+|Previous|7z    |1.5.5.838 |[Download](https://github.com/AgentMC/power8/wiki/Filez/Power8_v.1.5.5.838.7z) | [Read](https://github.com/AgentMC/power8/wiki/Changelog#version-155-beta-v155838-01122014)|
 
 # Statistics tracing #
 Previously we used simple and straightforward approach involving built-in Googlecode's analytics binding. Along with the number of downloads of certain versions, this provided us required statistics to analyze usages and trends.

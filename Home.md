@@ -20,7 +20,7 @@ Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/detai
 
 ## Current version ##
 
-Current version is **1.5.5 Beta: v.1.5.5.838**.<br/>
+Current version is **1.5.6 Beta: v.1.5.6.1576**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 

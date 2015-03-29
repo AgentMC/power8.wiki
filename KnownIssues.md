@@ -17,6 +17,7 @@ To do: convert to issues tab.
 ### Medium ###
   1. W8RTM: no transparency (should think twice before fixing... window may be not in Windows style after fix);
   1. No error message may be shown when user has no right to do power action;
+  1. When user fast switches auto-update off and then on, the related thread may not start properly. Workaround: wait at least 1.5 seconds when changing the state.
   1. XP: Menu from menu-button may show in inappropriate position;
   1. 7/8: seems sometimes something bad happens in unmanaged code, and heap corruption occurs in CLR. No STR yet, must investigate. Not reproduced for half a year.
 

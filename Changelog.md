@@ -1,3 +1,18 @@
+## Version 1.5.6 Beta (v.1.5.6.1576): 29.03.2015 ##
+Release dedicated to some bugs, optimizations and migration to GitHub.
+
+  1. `[new]` Migrated to GitHub!
+  1. `[changed]` Special mode applied from now on to Start menu image if user choses not to stretch it, making it sharper;
+  1. `[changed]` Slightly corrected the behavior of detach-removable-drives fix so it will be more stable;
+  1. `[changed]` Send little bit less data to Google Analytics;
+  1. `[fixed]` `OverflowException` occurring sometimes under 64 bit systems. It could prevent removable drives from being safe-detached (successor bug to fixes in 1.5.4 and 1.5.5);
+  1. `[fixed]` Labels in network-mapped drives under Computer manu-button. Now they show real user/system set display names, not target volume labels;
+  1. `[fixed]` Case when under special conditions under Windows 8.1 Power8 wouldn't integrate in the taskbar, and starts instead floating over desktop;
+  1. `[fixed]` `InvalidThreadStateException` which could occur if quickly switch update thread off and then on;
+  1. `[fixed-GA]` fixed `InvalidCastException` in `MfuList`;
+  1. `[fixed-GA]` Another attempt to fix `InvalidOperationException` in rare case, related to `PresentationSource`;
+
+
 ## Version 1.5.5 Beta (v.1.5.5.838): 01.12.2014 ##
 ...continue fixing (around 76% of automatically reported crashes is fixed).
 

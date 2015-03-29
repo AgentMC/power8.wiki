@@ -42,7 +42,7 @@ We also highly recommend to use <a href='http://www.jetbrains.com/resharper/feat
 
 ## Contact us! ##
 
-Project is developed by Kiev (Ukraine) and Gent (Belgium) based developers: <br />
+Project is developed by developers from Ukraine: <br />
 **Mike "AgentMC" Makarov**: (core logic, system integration) agentmc-at-mail.ru, skype: hack-designer;<br />
 **Andrey Khabalevskyi**: (UI, design, user interaction): xabalevskii-at-gmail.com, skype: xabalevskii;
 
@@ -73,7 +73,7 @@ Localization (20 languages) is done by:
 
 Want to **have Power8 in your language?** Read [Localization](https://github.com/AgentMC/power8/wiki/Localization) page.
 
-<b>Have ideas or suggestions?</b> Contact us directly, use forums below or create a pull request. Consult also these pages: [Roadmap](https://github.com/AgentMC/power8/wiki/Roadmap), [FeatureRequests](https://github.com/AgentMC/power8/wiki/FeatureRequests).
+<b>Have ideas or suggestions?</b> Contact us directly, or create a pull request. Consult also these pages: [Roadmap](https://github.com/AgentMC/power8/wiki/Roadmap), [FeatureRequests](https://github.com/AgentMC/power8/wiki/FeatureRequests).
 
 
 ## Donate Us ##

@@ -80,28 +80,6 @@ Want to **have Power8 in your language?** Read [Localization](https://github.com
 
 Want to help Power8 development? Visit [Donation Page](https://github.com/AgentMC/power8/wiki/Donate).
 
-## Get support\* ##
-
-\* Descriptions of forums taken from the respective forums directly, except minor additions; order of list at the moment of creation is the same as in my Opera bookmarks. If you're the site owner/admin and you want to put different description here, contact us. If you want to add your site to list, contact us as well.
-
-### Power8 support forums: ###
-  * [Myce.com](http://club.myce.com/f182/) - dedicated P8 support forum @ Myce: community on consumer electronics, gadgets and technology;
-  * [vk.com/power8](http://vk.com/power8) - группа Power8 вКонтакте / Power8 vKontacte group | Support account is http://vk.com/power8help;
-### Power8 dedicated disdcussion threads: ###
-  * [ForumsWindows8.com](http://www.forumswindows8.com/software/power8-start-menu-replacer-windows-8-a-6205.htm) - Windows 8 forums. Board also offers download links for W8 builds and software, including Power8;
-  * [Windows8Forums.com](http://windows8forums.com/windows-8-discussion/7158-power8-start-menu-replacer-windows8.html) - "The internet's #1 Windows 8 community";
-  * [EightForums.com](http://www.eightforums.com/software-apps/6213-power8-start-menu-replacer-windows-8-a.html) - Windows Eight Forums;
-  * [PcHelpForum.ru](http://pchelpforum.ru/f44/t96385/#post843797) - Форум компьютерной помощи;
-  * [CyberForum.ru](http://www.cyberforum.ru/windows8/thread574329.html) - Форум программистов и сисадминов `CyberForum.ru`;
-  * [Forum.KasperskyClub.ru](http://forum.kasperskyclub.ru/index.php?showtopic=35232) - Форум фан-клуба Лаборатории Касперского;
-  * [TheVista.ru](http://www.thevista.ru/forums.php?m=posts&q=17389) - Уже сегодня о Windows 8. Авторитетно о Windows 7 и Windows Phone;
-  * [iChip.ru](http://www.ichip.ru/forum/viewtopic?tid=10165&b_start:int=0&fid=61) - Форум журнала Chip-Россия;
-  * [GratiLog.net](http://www.gratilog.net/xoops/modules/newbb/viewtopic.php?topic_id=7955&forum=16) - Rien que des freewares;
-### Power8 is also mentioned in following threads: ###
-  * [MyDigitallLife.info](http://forums.mydigitallife.info/threads/34245-DISCUSSION-ISSUES-BUGS-Windows-8-Release-Preview-Build-8400/page57) - Windows 8 discussion thread @ MDL: My Digilal Life Forums;
-  * [OsZone.net](http://forum.oszone.net/thread-215633-7.html) -  Как вернуть меню "Пуск", отключить Metro UI... - топик на компьютерном информационном портале OS-Zone;
-  * [PcPortal.org.ru](http://pcportal.org.ru/forum/58-3236-70490-16-1341397783) - Кнопка Пуск для Windows 8 - топик на компьютерном портале PC Portal.
-
 ## What it can do already: ##
 
   1. Launches :) and positions itself in the Taskbar opposite to Show Desktop button. For Windows XP and Windows 10, it places itself *over* Start button;

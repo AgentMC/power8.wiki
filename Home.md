@@ -24,12 +24,12 @@ Current version is **1.5.6 Beta: v.1.5.6.1576**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
-<b>Power8 should work without problems. See [stability chart](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS#exceptions-tracing) for more information.<br/>
+<b>Power8 should work without problems. See [stability chart](https://github.com/AgentMC/power8/wiki/Usage-of-GoogleAnalytics#exceptions-tracing) for more information.<br/>
 However, some localizations may be outdated, and new features may contain bugs. If you find that new features behave glitchy, please notify us as well.</b>
 
 ## Download ##
 
-See [downloads page](https://github.com/AgentMC/power8/wiki/AboutDOWNLOADS). Please do <b>NOT</b> use Internet Explorer when downloading file since it may cause you installation problems.
+See [downloads page](https://github.com/AgentMC/power8/releases). Please do <b>NOT</b> use Internet Explorer when downloading file since it may cause you installation problems.
 
 You can also inspect the source online and download it as zip (see sidebar), or `clone` main repo with any git client (even with [Visual Studio](https://www.visualstudio.com/)). If you'd like to build the complete solution you will need to install <a href='http://www.advancedinstaller.com/'>Advanced Installer</a> to obtain MSI package.
 

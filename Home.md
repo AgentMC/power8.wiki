@@ -43,7 +43,7 @@ We also highly recommend to use <a href='http://www.jetbrains.com/resharper/feat
 ## Contact us! ##
 
 Project is developed by developers from Ukraine: <br />
-**Mike "AgentMC" Makarov**: (core logic, system integration) agentmc-at-mail.ru, skype: hack-designer;<br />
+**Mike "AgentMC" Makarov**: (core logic, system integration) agentmc-at-mail.ru or hackdesigner2010-at-hotmail.com, skype: hack-designer;<br />
 **Andrey Khabalevskyi**: (UI, design, user interaction): xabalevskii-at-gmail.com, skype: xabalevskii;
 
 Localization (20 languages) is done by:

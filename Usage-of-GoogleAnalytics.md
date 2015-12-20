@@ -9,6 +9,7 @@ The requests (so-called "events") contain only "ping" itself and bear no other u
   * Country of user launching Power8 - calculated by Google automatically based on IP. Power8 doesn't collect this information;
   * Power8 version & OS version - sent by Power8. Only pure version string (e.g. Windows NT 6.3.x.x) is sent, no other information is shared;
   * Language chosen by the system to present the Power8 UI to you. It may not be user language or some system setting, but rather most appropriate locale selected based on system interface UI.
+
 This is safe because:
   * We do not send any user-, computer-, domain- or network-specific information;
   * We send data over encrypted connection (https);

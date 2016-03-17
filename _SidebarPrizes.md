@@ -31,7 +31,7 @@
         <td align='center'><a href='http://www.windows8downloads.com/win8-power8-portable-ytnswzgk/'><img src='http://www.windows8downloads.com/img/awards/windows8compatible.png' alt='Compatible with Windows8' height='80' width='160' title='Windows8Downloads: compatible with Windows8' /></a></td>
     </tr>
     <tr>
-        <td align='center'><a href='http://www.winload.de/download/power8-118961#utm_source=PS&utm_medium=BL&utm_campaign=Badge'><img src='http://www.giga.de/static/badges/img/2320325_software.png' alt='Download Power8' border='0' title='Download Power8' /></a></td>
+        <td align='center'><a href='http://www.giga.de/downloads/power8-download/#utm_source=PS&utm_medium=BL&utm_campaign=Badge'><img src='http://www.giga.de/static/badges/img/2320325_software.png' alt='Download Power8' border='0' title='Download Power8' /></a></td>
     </tr>
 </table>
 

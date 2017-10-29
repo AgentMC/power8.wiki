@@ -1,27 +1,11 @@
-# You could donate Power 8 team #
+# You can donate Power 8 team #
 
-## Using PayPal ##
-For your convenience, we have buttons to donate with preselected equivalent currency - Euro or US Dollar. You chose the amount.
-<table border="0">
-<tr>
-    <td align="center">EUR</td><td align="center">USD</td>
-</tr>
-<tr><td>
-<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LYB9EABP2XPEG">
-<img src="https://www.paypalobjects.com/en_US/BE/i/btn/btn_donateCC_LG.gif" border="0" alt="PayPal - The safer, easier way to pay online!">
-</a></td>
-<td>
-<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=S7PMBXR7DBW2L">
-<img src="https://www.paypalobjects.com/en_US/BE/i/btn/btn_donateCC_LG.gif" border="0" alt="PayPal - The safer, easier way to pay online!">
-</a></td>
-</tr>
-</table>
-## Using WebMoney service ##
-Please visit [WebMoney](http://www.wmtransfer.com/) page
+Disclaimer: this was never a donationware, and I don't think we ever received any, but still, in case someone decides to express their "thank you" for the more than 5 years of help delivered by Power8...
 
-  * 318811672109 USD
-  * 303125879978 EUR
-  * 172727927927 RUB
-  * 295587260470 UAH
+### Using PayPal ###
+Please use the following quick link to share your gratitude to the developers: [paypal](https://paypal.me/MykhailoMakarov).
+
+### Using WebMoney service ###
+(accounts previously used here are not monitored anymore)
 
 Thank you;)

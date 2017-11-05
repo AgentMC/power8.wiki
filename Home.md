@@ -20,7 +20,7 @@ Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/detai
 
 ## Current version ##
 
-Current version is **1.5.6 Beta: v.1.5.6.1576**.<br/>
+Current version is **1.6.0 RTM: v.1.6.0.1616**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
@@ -85,23 +85,23 @@ Want to help Power8 development? Visit [Donation Page](https://github.com/AgentM
   1. Launches :) and positions itself in the Taskbar opposite to Show Desktop button. For Windows XP and Windows 10, it places itself *over* Start button;
   1. Styled similar to Show Desktop button (as in Developer Preview);
   1. Power and session features:
-    * Shutdown;
-    * Sleep;
-    * Hibernate;
-    * Restart;
-    * Log off;
-    * Lock screen (start screensaver);
-    * Lock Windows;
+      * Shutdown;
+      * Sleep;
+      * Hibernate;
+      * Restart;
+      * Log off;
+      * Lock screen (start screensaver);
+      * Lock Windows;
   1. Displays expanding "All Programs" menu as it was back in old good XP&98 time:
-    * With real icons;
-    * With real descriptions (from desktop.ini);
-    * Click to launch item;
+      * With real icons;
+      * With real descriptions (from desktop.ini);
+      * Click to launch item;
   1. On main button right-click:
-    * Allows to toggle auto-start;
-    * Allows to enable automatic check for updates;
-    * Allows to block Metro corner mouse rectangles;
-    * Allows to show About window;
-    * Allows to exit application;<br />
+      * Allows to toggle auto-start;
+      * Allows to enable automatic check for updates;
+      * Allows to block Metro corner mouse rectangles;
+      * Allows to show About window;
+      * Allows to exit application;<br />
 ![Screenshot of main context menu](https://github.com/AgentMC/power8/wiki/Images/Power8_401_3_MainContext.png)
   1. Context menu over menu items (Open folder, Open common folder, Run, Run as Administrator, ...):<br />
 ![Screenshot of context menu over Start Menu](https://github.com/AgentMC/power8/wiki/Images/Power8_401_2_WXP_Context.png) <br />
@@ -110,13 +110,13 @@ Want to help Power8 development? Visit [Donation Page](https://github.com/AgentM
   1. Checks for updates (see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Check-for-update));
   1. Has dedicated special menued folder buttons: open folder or show the menu with contents(see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Menu_buttons));
   1. Can search your PC and Internet 3 different ways (see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Search)):
-    * Immediate All Programs and Most Frequently Used (MFU) applications search;
-    * Windows Search returned results;
-    * Support for internet search (like "w driver");
+      * Immediate All Programs and Most Frequently Used (MFU) applications search;
+      * Windows Search returned results;
+      * Support for internet search (like "w driver");
   1. Shows MFU history taken from system (see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Recent_Applications_(MFU_List)));
   1. Shows Jump Lists for MFU elements (see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Recent_Applications_(MFU_List))):
-    * System Jump Lists for Windows 7 and 8, when obtainable;
-    * Elements from internal JL engine for all supported OS.
+      * System Jump Lists for Windows 7 and 8, when obtainable;
+      * Elements from internal JL engine for all supported OS.
   1. Allows you to pin/unpin MFU elements;
   1. Localized (see languages list above);
   1. Allows you to configure various settings in the settings window (see details [here](https://github.com/AgentMC/power8/wiki/FeatureDetails#Settings_window)).

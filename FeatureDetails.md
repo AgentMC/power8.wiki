@@ -227,3 +227,11 @@ Power8 enables you to use it with keyboard only.
     * Press **Right** or **Left** to open Jump-List dropdown;
     * Press **P** in Recent list to pin or unpin item. In Search results you can also press this key to pin/unpin an item in case it originates from the Recent list, however, this change will only affect Recent list layout and not the Search results;
     * Press **X** in Search results to expand or collapse group selected item is in.
+
+## 1.6.0: Immersive apps popup list ###
+
+![Apps-list](https://github.com/AgentMC/power8/wiki/Images/Power8_600_0_AppsList.png)
+
+A button was added in 1.6.0 to allow displaying the list of immersive apps installed in the system.
+
+By clicking the button a popup is displayed containing the apps. This popup can be operated from the keyboard as well, with ESC key allowing to close it and to return to main P8 window.

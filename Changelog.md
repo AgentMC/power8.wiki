@@ -1,3 +1,27 @@
+## Version 1.6.0 RTM (v.1.6.0.1616): 05.11.2017 ##
+Better Windows<sup>10</sup> support, extended immersive apps support and numerous bugfixes.
+This release combines various ideas I had, small and large features and fixes that I occasionally made during last 2.5 years.
+
+  1. `[new]` Apps button showing the popup with immersive apps in Windows<sup>8</sup>/Windows<sup>10</sup>.
+  1. `[new]` Extended immersive apps suppoprt in Power8, including Windows 10 apps which had to be treated in it's own way.
+  1. `[new]` New way of working with internal db files:
+      * More reliable and more often saving.
+      * Automatically optimize applicable DBs size on save.
+  1. `[changed]` Windows<sup>10</sup>: adjusted buttonstack location when snapping to right, left or bottom.
+  1. `[changed]` Windows<sup>7</sup>: made it work better and look nicer.
+  1. `[changed]` Replaced the donation info in Donate window. It now pops up on the start of a newly installed version.
+  1. `[changed]` Switching autoupdater from wiki file store to github cloud, which should be more reliable.
+  1. `[fixed]` One more attempt to fix the "Collection has been modified" `InvalidOperationEception` on search. There were many sources of this issue, I hope this place was the last one.
+  1. `[fixed]` `NullReferenceException` exception occurring in rare cases involving Windows Search returning empty data set.
+  1. `[fixed]` `ArgumentOutOfRange` exception occurring in rare cases involving Windows Search.
+  1. `[fixed]` Warning message appearing when a `CLSID`-based shortcut is invoked from P8.
+  1. `[fixed]` A deadlock occurring if a device is removed and added within small amount of time (e.g. bad flash drive connection).
+  1. `[fixed]` A rare race condition occurring when editing the Most Frequently Used list.
+  1. `[fixed]` Exception when Programs folder is either moved away from start menu or is incorrectly set up in the system.
+  1. `[fixed]` `ArgumentException` in `UserAssist` data parser occurring under undiscovered conditions.
+  1. `[fixed]` `ArgumentException` in `IApplicationDocumentsList` call.
+
+
 ## Version 1.5.6 Beta (v.1.5.6.1576): 29.03.2015 ##
 Release dedicated to some bugs, optimizations and migration to GitHub.
 

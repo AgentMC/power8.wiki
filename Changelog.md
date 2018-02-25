@@ -1,3 +1,10 @@
+## Version 1.6.1 Hotfix (v.1.6.1.1619): 25.02.2018 ##
+This is a fix for auto-updater to work after GitHub disabled support for "weak" TLS 1.0.
+
+  1. `[fixed]` "Unable to check for updates" issue occurring because of GitHub disabling support for TLS 1.0 being the default security protocol for Dot Net Framework 4.0 (and still being default even after updated to v 4.7)
+  1. `[fixed-GA]` `ObjectDisposedException` occurring due to race condition when a drive is removed between P8 process launch and `BtnStck` init.
+
+
 ## Version 1.6.0 RTM (v.1.6.0.1616): 05.11.2017 ##
 Better Windows<sup>10</sup> support, extended immersive apps support and numerous bugfixes.
 This release combines various ideas I had, small and large features and fixes that I occasionally made during last 2.5 years.

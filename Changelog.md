@@ -1,3 +1,11 @@
+## Version 1.6.2 Patch (v.1.6.2.1628): 31.10.2021 ##
+
+  1. `[new]` Greek localization
+  1. `[fixed-GA]` Fixed `InvalidCastException` with Windows error RPC_E_WRONG_THREAD when Power8 was killed by installer on Windows 10.
+  1. `[fixed]` Fix for Windows 10 v.1710, it manages package cache poorly and some system default packages have broken configuration.
+  1. `[fixed]` Safer way of showing the about window. Previously it wouldn't crash the application, but will show with a delay if certain localizable metadata was not properly specified.
+
+
 ## Version 1.6.1 Hotfix (v.1.6.1.1619): 25.02.2018 ##
 This is a fix for auto-updater to work after GitHub disabled support for "weak" TLS 1.0.
 

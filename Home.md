@@ -20,7 +20,7 @@ Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/detai
 
 ## Current version ##
 
-Current version is **1.6.1 Hotfix: v.1.6.1.1619**.<br/>
+Current version is **1.6.2 Patch: v.1.6.2.1628**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
@@ -29,7 +29,7 @@ However, some localizations may be outdated, and new features may contain bugs. 
 
 ## Download ##
 
-See [downloads page](https://github.com/AgentMC/power8/releases). Please do <b>NOT</b> use Internet Explorer when downloading file since it may cause you installation problems.
+See [downloads page](https://github.com/AgentMC/power8/releases). Please do <b>NOT</b> use Internet Explorer or MS Edge when downloading file since it may cause you installation problems.
 
 You can also inspect the source online and download it as zip (see sidebar), or `clone` main repo with any git client (even with [Visual Studio](https://www.visualstudio.com/)). If you'd like to build the complete solution you will need to install <a href='http://www.advancedinstaller.com/'>Advanced Installer</a> to obtain MSI package.
 
@@ -67,7 +67,8 @@ Localization (20 languages) is done by:
 | Serbian, Croatian         | George Vasiljevich         | djordje.vasiljevich@gmail.com |
 | Czech                     | DžejPý                     | dzejpy@klikni.cz              |
 | Romanian                  | Florin David               | <http://www.filecroco.com>    |
-| Korean                    | pCsOrI                     | pCsOrI@gmail.com |
+| Korean                    | pCsOrI                     | pCsOrI@gmail.com              |
+| Greek                     | George Georgiou            | geonetor@yahoo.gr             |
 
 \* Outdated
 

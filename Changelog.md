@@ -1,9 +1,19 @@
+## Version 1.6.3 Patch (v.1.6.3.1636): 18.08.2022 ##
+
+  1. `[new]` Ukrainian localization.
+  1. `[new]` Upgraded to .Net Framework 4.8. This means the application cannot unfortunately run on Windows XP anymore. Please use version 1.6.2 for Windows XP.
+  1. `[changed]` Improved the handling of environment variables.
+  1. `[changed]` When a Control Panel element is not properly registered under HKCR, pull Friendly Name from Control Panel namespace directly, without the resource evaluation. This does not cover for the broken Intel RST, which manages to supply a resource DLL with truncated string table.
+  1. `[fixed]` `InvalidOperationException` on shutdown introduced in July 2014 :) .
+
 ## Version 1.6.2 Patch (v.1.6.2.1628): 31.10.2021 ##
 
   1. `[new]` Greek localization
   1. `[fixed-GA]` Fixed `InvalidCastException` with Windows error RPC_E_WRONG_THREAD when Power8 was killed by installer on Windows 10.
   1. `[fixed]` Fix for Windows 10 v.1710, it manages package cache poorly and some system default packages have broken configuration.
   1. `[fixed]` Safer way of showing the about window. Previously it wouldn't crash the application, but will show with a delay if certain localizable metadata was not properly specified.
+
+Note: this is the last Windows XP supporting release. If the MSI does not work under Windows XP nevertheless, please update through the 7z file.
 
 
 ## Version 1.6.1 Hotfix (v.1.6.1.1619): 25.02.2018 ##

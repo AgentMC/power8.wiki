@@ -2,9 +2,9 @@
 
 ## The start menu replacer for Win8, styled and integrated inside taskbar. ##
 
-Designed for <b>Windows8</b>, works under <b>Windows10</b>, XP SP3 and Se7en SP1 as well.<br/>
+Designed for <b>Windows8</b>, works under <b>Windows10</b>, XP SP3 (up and including v.1.6.2) and Se7en SP1 as well.<br/>
 Screenshots below, and feature list below screenshots.<br />
-Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=17113'>(here)</a>. Works better with .Net 4.5 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=28978'>(here)</a>.
+Requires .Net Framework 4 for versions up and including 1.6.2 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=17113'>(here)</a>. Recommended and **required for v.1.6.3**: .Net 4.8 <a href='https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer'>(here)</a>.
 <br/>
 <p>Press about us: <a href='http://www.addictivetips.com/windows-tips/power8-start-menu-for-windows-8-that-can-block-metro-features/'>www.addictivetips.com</a> | <a href='http://www.geekissimo.com/2012/07/16/power8-miglior-menu-start-windows-8/'>www.geekissimo.com</a> | <a href='http://www.intowindows.com/power8-powerful-start-menu-for-windows-8/'>www.intowindows.com</a> | <a href='http://www.drwindows.de/content/414-power8-bisher-kompletteste-startmenue-ersatz-fuer-windows.html'>www.drwindows.de</a> | <a href='http://www.guiadowindows.net/power8/'>www.guiadowindows.net</a> | <a href='http://reviews.cnet.com/8301-33642_7-57496506-292/how-to-get-the-start-menu-back-in-windows-8/'>cnet.com</a> | <a href='http://www.geek.com/articles/chips/how-to-start-menu-in-windows-8-2012116/'>geek.com</a></p>
 
@@ -20,7 +20,7 @@ Requires .Net Framework 4 <a href='http://www.microsoft.com/en-us/download/detai
 
 ## Current version ##
 
-Current version is **1.6.2 Patch: v.1.6.2.1628**.<br/>
+Current version is **1.6.3 Patch: v.1.6.3.1636**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
@@ -33,7 +33,7 @@ See [downloads page](https://github.com/AgentMC/power8/releases). Please do <b>N
 
 You can also inspect the source online and download it as zip (see sidebar), or `clone` main repo with any git client (even with [Visual Studio](https://www.visualstudio.com/)). If you'd like to build the complete solution you will need to install <a href='http://www.advancedinstaller.com/'>Advanced Installer</a> to obtain MSI package.
 
-We also highly recommend to use <a href='http://www.jetbrains.com/resharper/features/index.html?linklogos'><img src='http://www.jetbrains.com/resharper/features/rs/rs1/rs120x30_white.gif' alt='ReSharper - The Most Intelligent Add-In To Visual Studio' border='0' /></a> when working with C# code. **@JetBrains**: thanks for supporting the open-source!
+We also highly recommend to use <a href='http://www.jetbrains.com/resharper/features/index.html?linklogos'><img height="20" src='https://resources.jetbrains.com/storage/products/company/brand/logos/ReSharper.svg' alt='ReSharper - The Most Intelligent Add-In To Visual Studio' border='0' /></a> when working with C# code. **@JetBrains**: thanks for supporting the open-source!
 
 ## Screenshots ##
 
@@ -43,7 +43,7 @@ We also highly recommend to use <a href='http://www.jetbrains.com/resharper/feat
 ## Contact us! ##
 
 Project is developed by developers from Ukraine: <br />
-**Mike "AgentMC" Makarov**: (core logic, system integration) agentmc-at-mail.ru or hackdesigner2010-at-hotmail.com, skype: hack-designer;<br />
+**Mike "AgentMC" Makarov**: (product idea, core logic, system integration) hackdesigner2010-at-hotmail.com, skype: hack-designer;<br />
 **Andrey Khabalevskyi**: (UI, design, user interaction): xabalevskii-at-gmail.com, skype: xabalevskii;
 
 Localization (20 languages) is done by:
@@ -52,6 +52,7 @@ Localization (20 languages) is done by:
 | ------------------------- | -------------------------- | ----------------------------- |
 | English                   | Power8 team                |                               |
 | Russian                   | Power8 team                |                               |
+| Ukrainian                 | Power8 team                |                               |
 | Swedish                   | Åke Engelbrektson          | <http://svenskasprakfiler.se> |
 | German\*                  | Mario Saternus             | mario.saternus@satiru.de      |
 | Dutch\*                   | Gerard Stenveld            | gstenveld@npz-nrz.nl          |

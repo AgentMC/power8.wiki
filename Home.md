@@ -4,7 +4,7 @@
 
 Designed for <b>Windows8</b>, works under <b>Windows10</b>, XP SP3 (up and including v.1.6.2) and Se7en SP1 as well.<br/>
 Screenshots below, and feature list below screenshots.<br />
-Requires .Net Framework 4 for versions up and including 1.6.2 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=17113'>(here)</a>. Recommended and **required for v.1.6.3**: .Net 4.8 <a href='https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer'>(here)</a>.
+Requires .Net Framework 4 for versions up and including 1.6.2 <a href='http://www.microsoft.com/en-us/download/details.aspx?id=17113'>(here)</a>. Recommended and **required for v.1.6.3 and above**: .Net 4.8 <a href='https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer'>(here)</a>.
 <br/>
 <p>Press about us: <a href='http://www.addictivetips.com/windows-tips/power8-start-menu-for-windows-8-that-can-block-metro-features/'>www.addictivetips.com</a> | <a href='http://www.geekissimo.com/2012/07/16/power8-miglior-menu-start-windows-8/'>www.geekissimo.com</a> | <a href='http://www.intowindows.com/power8-powerful-start-menu-for-windows-8/'>www.intowindows.com</a> | <a href='http://www.drwindows.de/content/414-power8-bisher-kompletteste-startmenue-ersatz-fuer-windows.html'>www.drwindows.de</a> | <a href='http://www.guiadowindows.net/power8/'>www.guiadowindows.net</a> | <a href='http://reviews.cnet.com/8301-33642_7-57496506-292/how-to-get-the-start-menu-back-in-windows-8/'>cnet.com</a> | <a href='http://www.geek.com/articles/chips/how-to-start-menu-in-windows-8-2012116/'>geek.com</a></p>
 
@@ -20,7 +20,7 @@ Requires .Net Framework 4 for versions up and including 1.6.2 <a href='http://ww
 
 ## Current version ##
 
-Current version is **1.6.3 Patch: v.1.6.3.1636**.<br/>
+Current version is **1.6.4 Patch: v.1.6.4.1640**.<br/>
 See [change log](https://github.com/AgentMC/power8/wiki/Changelog) for details on what's new in this release.<br/>
 See [known issues](https://github.com/AgentMC/power8/wiki/KnownIssues) for the list of problems already found.
 
@@ -46,7 +46,7 @@ Project is developed by developers from Ukraine: <br />
 **Mike "AgentMC" Makarov**: (product idea, core logic, system integration) hackdesigner2010-at-hotmail.com, skype: hack-designer;<br />
 **Andrey Khabalevskyi**: (UI, design, user interaction): xabalevskii-at-gmail.com, skype: xabalevskii;
 
-Localization (20 languages) is done by:
+Localization (21 languages) is done by:
 
 | Language                  | Done by                    | Contact info                  |
 | ------------------------- | -------------------------- | ----------------------------- |
@@ -70,6 +70,7 @@ Localization (20 languages) is done by:
 | Romanian                  | Florin David               | <http://www.filecroco.com>    |
 | Korean                    | pCsOrI                     | pCsOrI@gmail.com              |
 | Greek                     | George Georgiou            | geonetor@yahoo.gr             |
+| Slovenian                 | Jadran Rudec               | jrudec@gmail.com              |
 
 \* Outdated
 

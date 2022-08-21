@@ -1,3 +1,7 @@
+## Version 1.6.4 Patch (v.1.6.4.1640): 21.08.2022 ##
+
+  1. `[new]` Slovenian localization.
+
 ## Version 1.6.3 Patch (v.1.6.3.1636): 18.08.2022 ##
 
   1. `[new]` Ukrainian localization.
